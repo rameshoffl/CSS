@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>z index using CSS</title>
+    <link rel="stylesheet" href="./zindex.css">
+</head>
+<body>
+    <div class="outer">
+        <div class="inner">
+            <img src="./big-tasty-cheeseburger-delicious-hamburger-fresh-beef-burger-beef-hamburger-pork-burge-bbq-burger_890077-3564-removebg-preview.png" alt="" class="burger">
+            <img src="./Drink_with_straw-removebg-preview.png" alt="" class="drink">
+            <img src="./discount-sale-price-tag-design_1017-15624-removebg-preview.png" alt="" class="pricetag"> 
+        </div>
+    </div>
+    <script>
+        document.querySelector('.pricetag').addEventListener('click', function() {
+            alert('Price Tag Clicked!');
+        });
+    </script>
+</body>
+</html>
