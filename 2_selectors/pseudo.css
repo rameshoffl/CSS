@@ -1,0 +1,83 @@
+header>button:hover{
+    background-color: aqua;
+    color: black;
+}
+header>button{
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 5px;
+    border-width: 0;
+    box-shadow: 5px 5px 10px black;
+    height: 50px;
+    width: 50px;
+}
+header>button:active{
+    background-color: blue;
+}
+
+header>ol>li:nth-child(5){
+    color: aqua;
+}
+
+header >ol>li:nth-child(2n){
+    background-color: grey;
+}
+
+header>ol>li:nth-child(2n+1){
+    background-color: black;
+    color: white;
+}
+
+main>p::first-letter{
+    font-size: 30px;
+    color: red;
+}
+main>p::first-line{
+    font-style: italic;
+    font-weight: bold;
+    
+}
+
+main>p{
+    text-indent: 30px;
+    text-align: justify;
+}
+main>h1{
+    background-color: black;
+    color: grey;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    
+}
+
+main>h1::after{
+    content: "***";
+    color: aqua;
+}
+main>h1::before{
+    content:"***";
+    color: aqua;
+}
+
+main>p::selection{
+    background-color: red;
+}
+
+main>ul>li::marker{
+    color: aqua;
+}
+
+main>ul>li:nth-child(2n)::marker{
+    color: red;
+}
+
+input[type="text"]{
+    background-color: black;
+    color: rebeccapurple;
+    
+    border-radius: 5px;
+    border-width: 0;
+}

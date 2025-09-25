@@ -1,0 +1,38 @@
+/* Tagname Selector */
+
+nav{
+    background-color: brown;
+    color: coral;
+    display: flex;
+    align-items: end;
+}
+
+/* Id Selector */
+
+#my{
+    color: aqua;
+}
+
+/* Class Selector */
+
+.para{
+    color: bisque;
+    background-color: black;
+}
+.par{
+    color: antiquewhite;
+    background-color: darkgray;
+}
+
+/* Universal Selector */
+
+*{
+    font-style: italic;
+}
+
+/* Group Selector */
+
+h3,h4{
+    color: crimson;
+}
+
